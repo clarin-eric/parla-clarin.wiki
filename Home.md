@@ -28,10 +28,22 @@ $ xmllint --noout --schema Schema/tei-parla.xsd Resources/test.xml
 
 ## Changing the XML schema
 
-For those who would like to change the proposed Parla-CLARIN XML schema, either for their own use, or to contribute to its development, knowledge of how a TEI ODD schema is designed is needed: this is further explained in Chapters [https://www.tei-c.org/release/doc/tei-p5-doc/en/html/TD.html](22 "Documentation Elements") and [https://www.tei-c.org/release/doc/tei-p5-doc/en/html/USE.html](23 "Using the TEI") of the [https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html](TEI Guidelines).
+For those who would like to change the proposed Parla-CLARIN XML schema, either for their own use, 
+or to contribute to its development, knowledge of how a TEI ODD schema is designed is needed: 
+this is further explained in Chapters 
+[22 _Documentation Elements_](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/TD.html) and 
+[23 _Using the TEI_](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/USE.html) of the 
+[_TEI Guidelines_](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html).
 
-The Parla-CLARIN ODD can be found in the [Schema folder](https://github.com/clarin-eric/parla-clarin/tree/master/Schema) under the name of `tei-parla-odd.xml`. Once the ODD has been modified, it needs to be converted to the XML schemas (formal specifications) and HTML (the documentation). 
+The official Parla-CLARIN ODD can be found, just as the derived XML schemas, in the 
+[Schema folder](https://github.com/clarin-eric/parla-clarin/tree/master/Schema) under the name of `tei-parla-odd.xml`. 
+Once the ODD has been modified, it needs to be converted to 
+the XML schemas (formal specifications) and 
+HTML (the documentation). 
 
-The conversion is performed using the TEI XSLT Stylesheets, available at [https://github.com/TEIC/Stylesheets](GitHub). Note that it is assumed that they are cloned into the `parla-clarin/Stylesheets` folder (which is, however,  `.gitignore`ed).
+The conversion is performed using the TEI XSLT Stylesheets, available at 
+[GitHub](https://github.com/TEIC/Stylesheets). 
+Note that it is assumed that they are cloned into the `parla-clarin/Stylesheets` folder 
+(which is, however,  `.gitignore`ed).
 
-and the profile for the stylesheets found in the 
+To use the XSLT stylesheets you need the [`Saxon`](http://saxon.sourceforge.net/) program, either as a stand alone Java program, or as part of the Oxygen XML editor.
