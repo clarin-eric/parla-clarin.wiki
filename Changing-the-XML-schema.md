@@ -14,7 +14,7 @@ HTML (the documentation).
 
 The conversion is performed using the TEI XSLT Stylesheets, available at 
 [GitHub](https://github.com/TEIC/Stylesheets). 
-Note that it is assumed that they are cloned into the `parla-clarin/Stylesheets` directory
+Note that it is assumed that they are cloned into the `parla-clarin/bin/Stylesheets` directory
 (which is, however,  `.gitignore`ed). Note also that the `bin/` directory contains a [`Makefile`](https://github.com/clarin-eric/parla-clarin/blob/master/bin/Makefile) that implements the conversion to the schemas and HTML on a particular Linux enviroment.
 
 To use the XSLT stylesheets you need the [`Saxon`](http://saxon.sourceforge.net/) program, either as a stand alone Java program, or as part of the Oxygen XML editor. 
