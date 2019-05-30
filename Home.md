@@ -2,7 +2,7 @@
 
 This wiki documents how to use and contribute to the Parla-CLARIN schema for encoding parliamentary debates. 
 
-For background see the [CLARIN ParlaFormat workshop](https://www.clarin.eu/blog/clarin-parlaformat-workshop) and esp. its [presentation slides](https://www.clarin.eu/event/2019/parlaformat-workshop).
+For background see the [CLARIN ParlaFormat Workshop Blog](https://www.clarin.eu/blog/clarin-parlaformat-workshop) and esp. its [presentation slides](https://www.clarin.eu/event/2019/parlaformat-workshop).
 
 The table of contents is given in the right side-bar.
 
