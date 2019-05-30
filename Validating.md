@@ -1,0 +1,1 @@
+# Validating your data with the Parla-CLARIN XML schema
