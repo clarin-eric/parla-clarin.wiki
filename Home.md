@@ -1,1 +1,1 @@
-Welcome to the parla-clarin wiki!
+Welcome to the Parla-CLARIN wiki!
