@@ -24,7 +24,7 @@ To use the XSLT stylesheets you need the [`Saxon`](http://saxon.sourceforge.net/
 Assuming you are in the `parla-clarin/bin` directory and the TEI Stylesheets have been cloned into the `Stylesheets` directory, then the conversion to the various XML schema formats is performed (in Unix) by convenience shell programs tha call the appropriate XSLT stylesheets:
 
 ```
-$ Stylesheets/bin/teitorelaxng ../Schema/parla-clarinodd.xml ../Schema/parla-clarin.rng
+$ Stylesheets/bin/teitorelaxng ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.rng
 $ Stylesheets/bin/teitornc     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.rnc
 $ Stylesheets/bin/teitoxsd     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.xsd
 $ Stylesheets/bin/teitodtd     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.dtd
