@@ -8,7 +8,7 @@ this is further explained in Chapters
 [_TEI Guidelines_](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html).
 
 The official Parla-CLARIN ODD can be found, just as the derived XML schemas, in the 
-[Schema directory](https://github.com/clarin-eric/parla-clarin/tree/master/Schema) under the name of `tei-parla-odd.xml`. 
+[Schema directory](https://github.com/clarin-eric/parla-clarin/tree/master/Schema) under the name of `parla-clarin-odd.xml`. 
 Once the ODD has been modified, it needs to be converted to the XML schemas (formal specifications) and 
 HTML (the documentation). 
 
@@ -24,10 +24,10 @@ To use the XSLT stylesheets you need the [`Saxon`](http://saxon.sourceforge.net/
 Assuming you are in the `parla-clarin/bin` directory and the TEI Stylesheets have been cloned into the `Stylesheets` directory, then the conversion to the various XML schema formats is performed (in Unix) by convenience shell programs tha call the appropriate XSLT stylesheets:
 
 ```
-$ Stylesheets/bin/teitorelaxng ../Schema/tei-parla-odd.xml ../Schema/tei-parla.rng
-$ Stylesheets/bin/teitornc     ../Schema/tei-parla-odd.xml ../Schema/tei-parla.rnc
-$ Stylesheets/bin/teitoxsd     ../Schema/tei-parla-odd.xml ../Schema/tei-parla.xsd
-$ Stylesheets/bin/teitodtd     ../Schema/tei-parla-odd.xml ../Schema/tei-parla.dtd
+$ Stylesheets/bin/teitorelaxng ../Schema/parla-clarinodd.xml ../Schema/parla-clarin.rng
+$ Stylesheets/bin/teitornc     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.rnc
+$ Stylesheets/bin/teitoxsd     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.xsd
+$ Stylesheets/bin/teitodtd     ../Schema/parla-clarin-odd.xml ../Schema/parla-clarin.dtd
 ```
 
 ### Generating the documentation
@@ -37,6 +37,6 @@ The Parla-CLARIN TEI ODD also contains the documentation of the schema, which ca
 Assuming you are in the `parla-clarin/bin` directory and the TEI Stylesheets have been cloned into the `Stylesheets` directory, and that the output HTML is to be stored in the `parla-clarin/docs/index.html` file, then (on Linux) the conversion is invoked as follows:
 
 ```
-$ Stylesheets/bin/teitohtml --profiledir=/absolutepath/para-clarin/bin --profile=profile --odd ../Schema/tei-parla-odd.xml ../docs/index.html
+$ Stylesheets/bin/teitohtml --profiledir=/absolutepath/para-clarin/bin --profile=profile --odd ../Schema/parla-clarin-odd.xml ../docs/index.html
 ```
 The above means that we call the `teitohtml` script of the TEI Stylesheets (which then invokes the appropriate XSLT), that the profile directory is in the `para-clarin/bin` and is called, simply `profile`, that we are processing and `odd` document (rather than just any TEI document, as the ODD has some special characteristics, in particular that we want to generate the documentation of all the defined elements, classes, and attributes), and that the input is out Parla-CLARIN TEI ODD, and the output should go to `para-clarin/docs/index.html` (where GitHub finds it and displays it on https://clarin-eric.github.io/parla-clarin/).
