@@ -28,7 +28,7 @@ Here is how to use `jing` (which is much faster in validation than xmllint), whi
 $ jing Schema/parla-clarin.rng Examples/Parla-CLARIN-Exemplar.xml
 ``` 
 
-If your corpus is composed form of a number of XML files, which are all XIncluded from the corpus root file, you need xmllint to (first) make the complete XML document by XIncluding the files. So, if your root file is "Examples/siParl2.0/siParl.tei/siParl-sample.xml", here is how you can validate it:
+If your corpus is composed form of a number of XML files, which are all XIncluded from the corpus root file, you need xmllint to (first) make the complete XML document by XIncluding the files. So, if your root file is `Examples/siParl2.0/siParl.tei/siParl-sample.xml`, here is how you can validate it:
 
 ```
 $ xmllint --xinclude --relaxng Schema/parla-clarin.rng Examples/siParl2.0/siParl.tei/siParl-sample.xml
