@@ -10,16 +10,22 @@ Although any of the above schemas can be used to validate your XML documents, th
 
 For Unix users, `xmllint` can be used for validation, although `jing` is better for validating against RelaxNG. For Windows users, it is probably easiest to validate using the Oxygen XML editor for validation, although the command line `xmllint` can also be used. 
 
-Here is how to use `xmllint` for validation under Unix, assuming you are in the `parla-clarin` directory, and your file is `Resources/test.xml`:
+Here is how to use `xmllint` for validation under Unix, assuming you are in the `parla-clarin` directory, your file is `Examples/Parla-CLARIN-Exemplar.xml`, and you want to use the W3C XML schema (.xsd):
 
 ```
-$ xmllint --noout --schema Schema/parla-clarin.xsd Resources/test.xml
+$ xmllint --noout --schema Schema/parla-clarin.xsd Examples/Parla-CLARIN-Exemplar.xml
 ```
 
-Here is how to use `jing`:
+And here is how to do it if you want to use the RelaxNG schema (.rng):
 
 ```
-$ jing Schema/parla-clarin.rng Resources/test.xml
+$ xmllint --noout --relaxng Schema/parla-clarin.rng Examples/Parla-CLARIN-Exemplar.xml
+```
+
+Here is how to use `jing`, which expects a RelaxNG schema:
+
+```
+$ jing Schema/parla-clarin.rng Examples/test.xml
 ``` 
 
 If your corpus is composed form of a number of XML files, which are all XIncluded from the corpus root file, you need xmllint to (first) make the complete XML document by XIncluding the files. So, if your root file is named "corpus.xml", here is how you can validate it:
