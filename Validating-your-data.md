@@ -31,7 +31,7 @@ $ jing Schema/parla-clarin.rng Examples/Parla-CLARIN-Exemplar.xml
 If your corpus is composed form of a number of XML files, which are all XIncluded from the corpus root file, you need xmllint to (first) make the complete XML document by XIncluding the files. So, if your root file is `Examples/siParl2.0/siParl.tei/siParl-sample.xml`, here is how you can validate it:
 
 ```
-$ xmllint --xinclude --relaxng Schema/parla-clarin.rng Examples/siParl2.0/siParl.tei/siParl-sample.xml
+$ xmllint --noout --xinclude --relaxng Schema/parla-clarin.rng Examples/siParl2.0/siParl.tei/siParl-sample.xml
 ``` 
 
 or
